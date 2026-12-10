@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8570045795481052726
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -3474264369315901479, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2ba80378e78bce94981d1bd7be5d1b97, type: 2}
+    - target: {fileID: -2824697841879198372, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: weaponDescriptor
+      value: 
+      objectReference: {fileID: 11400000, guid: f798ae43b44ceea46962100ce4c6c80b, type: 2}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: batteryLow
+      value: 
+      objectReference: {fileID: 2800000, guid: 96c974354c18dc146a2c78696f7f9e35, type: 3}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: batteryMid
+      value: 
+      objectReference: {fileID: 2800000, guid: 96c974354c18dc146a2c78696f7f9e35, type: 3}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: batteryFull
+      value: 
+      objectReference: {fileID: 2800000, guid: 75c0c7284df38e54193534ff35a4d2df, type: 3}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: gunVariation
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: revolverBeam
+      value: 
+      objectReference: {fileID: 456899678020048964, guid: 9ed26877678ca2a49b9dc29d625abede, type: 3}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: revolverBeamSuper
+      value: 
+      objectReference: {fileID: 5996390793577627862, guid: 149e5710a1e8f4e4492a910909e766aa, type: 3}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: batteryCharges.Array.data[0]
+      value: 
+      objectReference: {fileID: 2800000, guid: 60b3ab0e1706bd045ae523d570771dcc, type: 3}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: batteryCharges.Array.data[1]
+      value: 
+      objectReference: {fileID: 2800000, guid: 2b9c2e0eb9cc4dd44b9f9815b8590d69, type: 3}
+    - target: {fileID: 1405480610512545704, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: batteryCharges.Array.data[2]
+      value: 
+      objectReference: {fileID: 2800000, guid: 54d7c6106b7d1934780c2ec08025546b, type: 3}
+    - target: {fileID: 2524187625483461696, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 2524187625483461696, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -70
+      objectReference: {fileID: 0}
+    - target: {fileID: 2524187625483461696, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 2731265036536201173, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 2e04f1360f3fa8344a9b7b5feaaf8206, type: 3}
+    - target: {fileID: 3050202252899990067, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_Name
+      value: Revolver Malevolent
+      objectReference: {fileID: 0}
+    - target: {fileID: 7961252949440550384, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_Color.b
+      value: 0.2509804
+      objectReference: {fileID: 0}
+    - target: {fileID: 7961252949440550384, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_Color.g
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 7961252949440550384, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8365508193177701355, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 2ba80378e78bce94981d1bd7be5d1b97, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3050202252899990067, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 6360049509456791094}
+    - targetCorrespondingSourceObject: {fileID: 3050202252899990067, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1338609806236611408}
+  m_SourcePrefab: {fileID: 100100000, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+--- !u!1 &6681817886946319365 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3050202252899990067, guid: e8475623d04e65547b623a43f5ae366d, type: 3}
+  m_PrefabInstance: {fileID: 8570045795481052726}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6360049509456791094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6681817886946319365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1305680709, guid: 1deaceb748ebaee44ae478ab266d83d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ChargeModule:
+    Enabled: 1
+    PierceChargeRate: 1.75
+    RechargeRate: 0.3
+    RechargeColours:
+    - {r: 1, g: 0, b: 0, a: 1}
+    - {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+    UseTextureScreen: 1
+  _shotDelay: 0.1
+--- !u!114 &1338609806236611408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6681817886946319365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1856441048, guid: 1deaceb748ebaee44ae478ab266d83d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ExtendedColour: 5
